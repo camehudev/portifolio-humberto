@@ -1,5 +1,6 @@
 import "../components/Home.css";
-import banner_face from './../assets/banner-facebook.png'
+import banner_desktop from './../assets/banner-destop.jpg'
+import banner_mobile from './../assets/banner-mobile.jpg'
 import sobre_mim from './../assets/sobre-mim.png'
 import conhecimentos from './../assets/conhecimentos.png'
 import conhecimentos_icones from './../assets/conhecimentos-icones.png'
@@ -17,7 +18,9 @@ const Home = () => {
     <div  className="home">
        <div className="flex w-full">
             <img 
-              src={banner_face} 
+              src={banner_desktop} 
+              srcSet={banner_desktop}
+              sizes="(max-width:768px) 100w, 1440w"
               alt="Banner Principal" 
               className="w-full md:w-8 lg:w-full h-auto object-cover" 
             />
