@@ -1,5 +1,5 @@
 import "../components/Home.css";
-import banner_face from './../assets/facebook _capa.jpg'
+import banner_face from './../assets/banner-facebook.png'
 import sobre_mim from './../assets/sobre-mim.png'
 import conhecimentos from './../assets/conhecimentos.png'
 import conhecimentos_icones from './../assets/conhecimentos-icones.png'
@@ -7,22 +7,23 @@ import saldo_livre from './../assets/saldo_livre.png'
 import projetos from './../assets/projetos.png'
 import { Card } from 'primereact/card';
 import { Button } from 'primereact/button';
-import logo_portifolio from './../assets/logo-portifolio.png'
+import logo_portifolio from './../assets/banner-facebook.png'
         
         
 
 
 const Home = () => {
   return (
-    <div  className="home ">
-      <div className="flex flex-column justify-content-center shadow-4" style={{width:'46.3%', background:'#fff'}}>     
-          <div className="flex justify-content-center">
+    <div  className="home">
+       <div className="flex w-full">
             <img 
               src={banner_face} 
               alt="Banner Principal" 
               className="w-full md:w-8 lg:w-full h-auto object-cover" 
             />
-          </div>
+      </div>
+      <div className="flex flex-column justify-content-center shadow-4 p-2" style={{background:'#fff'}}>     
+         
 
           <div className="flex justify-content-center w-35rem">
             <div className="flex flex-column text-center">
@@ -273,13 +274,14 @@ const Home = () => {
 
               
 
-            <footer className="w-full justify-content-center align-itens-center text-center text-bold p-2 mt-6" style={{background:'#226EAD', color:'#fff'}}>
-              <span className="p-3">Bem vindo! </span>
-
-            </footer>
-
+            
         
       </div>
+      <footer className="w-full justify-content-center align-itens-center text-center text-bold p-2" style={{background:'#226EAD', color:'#fff'}}>
+              <span className="p-3">Bem vindo! </span>
+
+      </footer>
+
     </div>
   )
 }
