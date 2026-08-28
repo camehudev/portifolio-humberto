@@ -7,7 +7,7 @@ import saldo_livre from './../assets/saldo_livre.png'
 import projetos from './../assets/projetos.png'
 import { Card } from 'primereact/card';
 import { Button } from 'primereact/button';
-import logo_portifolio from './../assets/banner-facebook.png'
+import logo_portifolio from './../assets/logo-portifolio.png'
         
         
 
@@ -22,7 +22,7 @@ const Home = () => {
               className="w-full md:w-8 lg:w-full h-auto object-cover" 
             />
       </div>
-      <div className="flex flex-column justify-content-center shadow-4 p-2" style={{background:'#fff'}}>     
+      <div className="flex flex-column justify-content-center  p-2" style={{background:'#fff'}}>     
          
 
           <div className="flex justify-content-center w-35rem">
