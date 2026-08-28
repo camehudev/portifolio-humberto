@@ -262,7 +262,7 @@ const Home = () => {
                             outlined 
                             onClick={() => {
                               // Substitua pela URL do seu projeto real
-                              window.open('https://ui-resgistro-gasto.vercel.app/login', '_blank', 'noopener,noreferrer');
+                              window.open('https://portifolio-humberto-five.vercel.app/', '_blank', 'noopener,noreferrer');
                             }}
                           />
                       </div>
