@@ -30,8 +30,10 @@ const Home = () => {
 
           <div className="flex justify-content-center w-35rem">
             <div className="flex flex-column text-center">
-              <div className="text-3xl font-bold">Carlos Humberto</div>
-              <div>Desenvolvedor Full Stack</div>
+              <div className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold">
+                  Carlos Humberto
+                </div>
+              <div className="text-1xl sm:text-2xl md:text-3xl lg:text-4xl">Desenvolvedor Full Stack</div>
             </div>
           </div>
             <div className="flex justify-content-center gap-6 flex-wrap p-4 ">
